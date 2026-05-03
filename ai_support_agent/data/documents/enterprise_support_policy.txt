@@ -1,0 +1,276 @@
+TECHCORP GLOBAL — ENTERPRISE SUPPORT POLICY
+==============================================
+Document Version: 4.0 | Effective Date: January 1, 2026 | Department: Enterprise Services
+
+TABLE OF CONTENTS
+-----------------
+1. Overview
+2. Support Tiers
+3. Service Level Agreements (SLAs)
+4. Support Channels
+5. Incident Management
+6. Escalation Procedures
+7. Proactive Support Services
+8. On-Site Support
+9. Dedicated Account Management
+10. Training and Enablement
+11. Compliance and Security
+12. Contact Information
+
+1. OVERVIEW
+-----------
+TechCorp Global Enterprise Support provides comprehensive, mission-critical support services designed for organizations that depend on TechCorp technology for their daily operations. Our enterprise support programs are tailored to meet the unique needs of businesses of all sizes, from small businesses with 10 devices to multinational corporations with tens of thousands of deployed units.
+
+This policy outlines the support services, response commitments, and escalation procedures available to TechCorp enterprise customers. Enterprise support is available as an add-on to any enterprise purchase agreement.
+
+2. SUPPORT TIERS
+------------------
+
+TIER 1: BUSINESS ESSENTIALS (included with enterprise purchases)
+- Business hours support: Monday-Friday, 8AM-6PM local time
+- Email and phone support
+- 8-hour response time for critical issues
+- 24-hour response time for non-critical issues
+- Access to enterprise knowledge base
+- Quarterly business review
+
+TIER 2: BUSINESS PROFESSIONAL ($15/device/month)
+- Extended hours support: Monday-Friday, 7AM-10PM local time; Saturday 8AM-5PM
+- Email, phone, and chat support
+- 4-hour response time for critical issues
+- 8-hour response time for non-critical issues
+- Dedicated support queue (skip general queue)
+- Dedicated account manager
+- Monthly business review
+- Proactive monitoring for critical systems
+
+TIER 3: BUSINESS PREMIUM ($30/device/month)
+- 24/7/365 support
+- All channels including dedicated hotline
+- 1-hour response time for critical issues
+- 4-hour response time for non-critical issues
+- Named senior support engineers
+- On-site support availability (4-hour response in metro areas)
+- Hot-swap device replacement (next business day)
+- Weekly check-in calls
+- Proactive fleet health monitoring
+- Custom integration support
+
+TIER 4: MISSION CRITICAL ($50/device/month)
+- 24/7/365 premium support
+- 15-minute response time for critical issues
+- 1-hour response time for non-critical issues
+- Dedicated support team (3-5 named engineers)
+- On-site support (2-hour response in metro areas, 4-hour nationwide)
+- Hot-swap device replacement (same-day in metro areas)
+- Proactive issue prevention with AI-powered monitoring
+- Custom SLAs negotiable
+- Executive escalation path
+- Disaster recovery support
+
+3. SERVICE LEVEL AGREEMENTS (SLAs)
+-------------------------------------
+
+SEVERITY LEVELS:
+- Severity 1 (Critical): Complete system failure or major feature unavailable affecting entire organization. Business impact: Operations halted.
+- Severity 2 (High): Major feature impaired with limited workaround available. Business impact: Significant degradation.
+- Severity 3 (Medium): Minor feature impaired with workaround available. Business impact: Moderate inconvenience.
+- Severity 4 (Low): General inquiry, feature request, or minor cosmetic issue. Business impact: Minimal.
+
+RESPONSE TIME COMMITMENTS (by tier):
+
+| Severity | Essentials | Professional | Premium | Mission Critical |
+|----------|-----------|-------------|---------|-----------------|
+| Sev 1    | 8 hours   | 4 hours     | 1 hour  | 15 minutes      |
+| Sev 2    | 24 hours  | 8 hours     | 4 hours | 1 hour          |
+| Sev 3    | 48 hours  | 24 hours    | 8 hours | 4 hours         |
+| Sev 4    | 5 days    | 48 hours    | 24 hours| 8 hours         |
+
+RESOLUTION TARGETS:
+- Severity 1: Resolution or workaround within 4-24 hours depending on tier
+- Severity 2: Resolution within 1-5 business days depending on tier
+- Severity 3: Resolution within 5-15 business days depending on tier
+- Severity 4: Resolution within 15-30 business days depending on tier
+
+SLA CREDITS: If TechCorp fails to meet the committed response times, enterprise customers may be eligible for SLA credits:
+- 10% monthly credit for 1 SLA breach per month
+- 20% monthly credit for 2+ SLA breaches per month
+- 50% monthly credit for 3+ Severity 1 SLA breaches in a quarter
+
+4. SUPPORT CHANNELS
+---------------------
+
+PHONE SUPPORT:
+- Enterprise Support Line: 1-800-TECH-BIZ (1-800-832-4249)
+- Mission Critical Hotline: Available to Tier 3 and 4 customers (dedicated number provided at onboarding)
+- International: Regional numbers available for local-rate calling
+
+EMAIL SUPPORT:
+- General Enterprise: enterprise-support@techcorp-global.com
+- Critical Issues: critical@techcorp-global.com
+- Account Management: enterprise-accounts@techcorp-global.com
+
+ONLINE PORTAL:
+- Enterprise Support Portal: enterprise.techcorp-global.com/support
+- Ticket submission, tracking, and history
+- Fleet management dashboard
+- Knowledge base and documentation
+- Community forum for enterprise admins
+
+API INTEGRATION:
+- REST API for ticket management integration with ServiceNow, Jira, Zendesk
+- Webhook support for real-time ticket status updates
+- SSO integration for seamless portal access
+
+5. INCIDENT MANAGEMENT
+-------------------------
+
+INCIDENT LIFECYCLE:
+1. Detection: Issue identified by customer, monitoring system, or proactive scan
+2. Reporting: Incident logged via support channel with severity classification
+3. Triage: Support engineer reviews and confirms severity, assigns to appropriate team
+4. Investigation: Root cause analysis begins, customer updated on progress
+5. Resolution: Fix implemented and verified with customer
+6. Closure: Incident closed after customer confirmation
+7. Review: Post-incident review for Severity 1 and 2 incidents
+
+INCIDENT COMMUNICATION:
+- Severity 1: Updates every 30 minutes until resolution
+- Severity 2: Updates every 2 hours during business hours
+- Severity 3: Updates every 24 hours
+- Severity 4: Updates at key milestones
+
+POST-INCIDENT REPORTS:
+For Severity 1 incidents, a detailed Root Cause Analysis (RCA) report is provided within 5 business days, including:
+- Timeline of events
+- Root cause identification
+- Impact assessment
+- Corrective actions taken
+- Preventive measures implemented
+
+6. ESCALATION PROCEDURES
+---------------------------
+
+AUTOMATIC ESCALATION:
+- Severity 1 issues are automatically escalated to senior management after 2 hours without resolution
+- Stale tickets (no update in 24+ hours) are automatically escalated
+
+CUSTOMER-INITIATED ESCALATION:
+Level 1: Support engineer → Team lead (call support and request escalation)
+Level 2: Team lead → Support manager (email enterprise-escalation@techcorp-global.com)
+Level 3: Support manager → Director of Enterprise Support (call escalation hotline)
+Level 4: Director → VP of Customer Success (email vp-customersuccess@techcorp-global.com)
+
+EXECUTIVE ESCALATION (Tier 4 only):
+- Direct access to VP-level executives for critical business-impact issues
+- Guaranteed response within 30 minutes
+- Available 24/7 for Severity 1 incidents
+
+7. PROACTIVE SUPPORT SERVICES
+---------------------------------
+Available for Professional tier and above:
+
+FLEET HEALTH MONITORING:
+- Real-time monitoring of device health metrics (battery, storage, performance)
+- Automated alerts for devices approaching failure thresholds
+- Monthly fleet health reports with recommendations
+- Predictive failure detection using AI/ML models
+
+SECURITY MONITORING:
+- Vulnerability alerts specific to deployed TechCorp products
+- Security patch deployment tracking
+- Compliance status dashboard
+- Threat intelligence briefings (Premium and Mission Critical tiers)
+
+SOFTWARE MANAGEMENT:
+- OS and firmware update scheduling and deployment
+- Staged rollout support with rollback capabilities
+- Compatibility testing for enterprise applications
+- Pre-release testing access for upcoming updates
+
+8. ON-SITE SUPPORT
+--------------------
+Available for Premium and Mission Critical tiers:
+
+COVERAGE:
+- Metro areas: 4-hour response (Premium), 2-hour response (Mission Critical)
+- Non-metro areas: Next business day (Premium), 4-hour response (Mission Critical)
+- International: Response times vary by location (consult with account manager)
+
+ON-SITE SERVICES:
+- Hardware repair and replacement
+- Device setup and migration assistance
+- Network troubleshooting
+- Training delivery at customer site
+- Health check and preventive maintenance
+
+SCHEDULING:
+- On-demand for urgent issues
+- Scheduled visits for planned maintenance and deployments
+- Regular on-site presence available for Mission Critical customers (weekly or monthly)
+
+9. DEDICATED ACCOUNT MANAGEMENT
+-----------------------------------
+Available for Professional tier and above:
+
+YOUR ACCOUNT MANAGER PROVIDES:
+- Single point of contact for all TechCorp matters
+- Quarterly (Professional) or monthly (Premium/Mission Critical) business reviews
+- Product roadmap briefings
+- Renewal and upgrade recommendations
+- Issue tracking and resolution oversight
+- Budget planning assistance
+- Custom solutions consultation
+
+TECHNICAL ACCOUNT MANAGER (Mission Critical only):
+- Deep technical expertise on TechCorp products
+- Architecture and deployment planning
+- Custom integration development support
+- Performance optimization consulting
+- Disaster recovery planning
+
+10. TRAINING AND ENABLEMENT
+------------------------------
+
+AVAILABLE TRAINING:
+- Admin training: Device management, MDM configuration, security policies
+- End-user training: Device orientation, productivity features, best practices
+- IT staff training: Advanced troubleshooting, deployment planning, integration
+
+DELIVERY METHODS:
+- Online (self-paced): Access via enterprise.techcorp-global.com/training
+- Live virtual: Instructor-led webinars (included for Professional+)
+- On-site: Instructor-led training at customer location (Premium and Mission Critical)
+- Custom curriculum: Tailored training programs for specific organizational needs
+
+CERTIFICATION:
+- TechCorp Certified Administrator (TCA)
+- TechCorp Certified Deployment Specialist (TCDS)
+- Certifications valid for 2 years with renewal options
+
+11. COMPLIANCE AND SECURITY
+------------------------------
+TechCorp Enterprise Support maintains the following compliance certifications:
+
+- SOC 2 Type II (annual audit)
+- ISO 27001:2022
+- GDPR (EU data protection)
+- HIPAA (healthcare data, available with BAA)
+- FedRAMP Moderate (US government)
+- PCI DSS Level 1 (payment data)
+- CCPA (California consumer privacy)
+
+DATA HANDLING:
+- All support interactions are logged and encrypted
+- Customer data accessed during support is handled per DPA (Data Processing Agreement)
+- Support engineers are background-checked and undergo annual security training
+- Data residency options available (US, EU, APAC)
+
+12. CONTACT INFORMATION
+-------------------------
+Enterprise Support: 1-800-TECH-BIZ (1-800-832-4249)
+Critical Issues: critical@techcorp-global.com
+Enterprise Portal: enterprise.techcorp-global.com
+Account Management: enterprise-accounts@techcorp-global.com
+Enterprise Sales: enterprise-sales@techcorp-global.com
+Training: enterprise-training@techcorp-global.com

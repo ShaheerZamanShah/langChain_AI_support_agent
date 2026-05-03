@@ -1,0 +1,256 @@
+TECHCORP GLOBAL — PRODUCT MANUAL
+===================================
+TechCorp Nova X1 Smartphone
+Model: TCN-X1-2026 | Manual Version: 2.0
+
+TABLE OF CONTENTS
+-----------------
+1. Package Contents
+2. Device Overview
+3. Initial Setup
+4. Basic Operations
+5. Camera System
+6. Battery and Charging
+7. Connectivity
+8. Security Features
+9. Display Settings
+10. Storage Management
+11. Accessibility Features
+12. Software Updates
+13. Troubleshooting Quick Reference
+14. Technical Specifications
+15. Safety Information
+
+1. PACKAGE CONTENTS
+---------------------
+Your TechCorp Nova X1 package includes:
+- TechCorp Nova X1 Smartphone
+- USB-C to USB-C charging cable (1 meter)
+- 45W TechPower fast charger
+- SIM ejector tool
+- Quick Start Guide
+- Safety and Warranty leaflet
+
+If any items are missing from your package, contact TechCorp Customer Service within 48 hours of purchase.
+
+2. DEVICE OVERVIEW
+--------------------
+The TechCorp Nova X1 features:
+- 6.7-inch AMOLED display with 120Hz adaptive refresh rate
+- Titanium frame with Gorilla Glass Armor front and back
+- Triple camera system (200MP main + 50MP ultrawide + 30MP telephoto)
+- Qualcomm Snapdragon 8 Gen 4 processor
+- 12GB RAM
+- 256GB / 512GB / 1TB storage options
+- 5500mAh battery with 45W wired and 15W wireless charging
+- IP68 water and dust resistance (submersible up to 1.5 meters for 30 minutes)
+- Under-display fingerprint sensor
+- Stereo speakers with Dolby Atmos support
+- 5G connectivity (Sub-6GHz and mmWave)
+
+PHYSICAL BUTTONS AND PORTS:
+- Right side: Power button, Volume up/down buttons
+- Bottom: USB-C port, SIM tray slot, primary microphone, speaker
+- Top: Secondary microphone, IR blaster
+- Left side: Customizable action button
+
+3. INITIAL SETUP
+------------------
+Step 1: Insert your SIM card using the provided ejector tool. The SIM tray is located on the bottom of the device.
+Step 2: Press and hold the power button for 3 seconds to turn on the device.
+Step 3: Select your preferred language and region.
+Step 4: Connect to a WiFi network or use mobile data for setup.
+Step 5: Sign in with your TechCorp ID or create a new account.
+Step 6: Accept the terms of service and privacy policy.
+Step 7: Set up security (fingerprint, face recognition, PIN, or pattern).
+Step 8: Choose whether to transfer data from an old device using TechCorp MigrateEasy.
+Step 9: Customize your home screen layout and notification preferences.
+Step 10: Complete setup and explore the TechCorp Nova X1.
+
+DATA TRANSFER: TechCorp MigrateEasy supports data transfer from both Android and iOS devices. Transfer includes contacts, messages, photos, apps, and settings. Connect both devices to the same WiFi network for wireless transfer, or use a USB-C to USB-C cable for faster wired transfer.
+
+4. BASIC OPERATIONS
+---------------------
+GESTURES:
+- Swipe up from bottom: Go to home screen
+- Swipe up and hold: Open recent apps
+- Swipe from either edge: Go back
+- Swipe down from top: Notification panel
+- Swipe down twice: Quick settings
+- Double-tap power button: Open camera
+- Long-press power button: Voice assistant
+
+CUSTOMIZABLE ACTION BUTTON:
+The action button on the left side can be configured for quick access to:
+- Flashlight
+- Camera
+- Voice recorder
+- Silent mode toggle
+- Any installed application
+
+Configure via Settings > Action Button > Customize.
+
+NOTIFICATION MANAGEMENT:
+- Access all notifications by swiping down from the top
+- Long-press a notification to manage channel settings
+- Group notifications by app or conversation
+- Priority notifications bypass Do Not Disturb mode
+- Schedule notification summaries at set times
+
+5. CAMERA SYSTEM
+------------------
+MAIN CAMERA (200MP):
+- Pixel-binning technology for enhanced low-light performance (12.5MP output)
+- Optical Image Stabilization (OIS)
+- Pro mode with manual controls (ISO, shutter speed, white balance, focus)
+- Night mode with AI scene detection
+- 8K video recording at 30fps, 4K at 60fps/120fps
+
+ULTRAWIDE CAMERA (50MP):
+- 120-degree field of view
+- Auto-distortion correction
+- Macro mode (focus distance as close as 2cm)
+
+TELEPHOTO CAMERA (30MP):
+- 3x optical zoom, up to 30x digital zoom
+- OIS for stable zoomed shots
+- Space Zoom with AI enhancement
+
+FRONT CAMERA (32MP):
+- Under-display selfie camera
+- Portrait mode with background blur
+- 4K video recording at 60fps
+- Face recognition support
+
+CAMERA MODES:
+- Photo, Video, Portrait, Night, Pro, Panorama, Slow Motion, Time-Lapse, Food, Document Scanner, AR Stickers
+
+6. BATTERY AND CHARGING
+--------------------------
+BATTERY SPECIFICATIONS:
+- 5500mAh capacity
+- 45W wired fast charging (0 to 100% in approximately 55 minutes)
+- 15W wireless charging (Qi2 compatible)
+- 5W reverse wireless charging
+- Estimated battery life: Up to 14 hours screen-on time
+
+CHARGING GUIDELINES:
+- Use the included 45W TechPower charger for optimal charging speed
+- Third-party chargers must be USB-PD 3.0 compatible for fast charging
+- Wireless charging requires a Qi2-compatible charging pad
+- Optimal charging temperature: 50°F to 95°F (10°C to 35°C)
+- Avoid charging in extreme temperatures
+- Battery health feature limits charge to 80% when enabled to extend battery lifespan
+
+BATTERY SAVING MODES:
+- Adaptive Battery: Uses AI to limit power to infrequently used apps
+- Power Saving Mode: Reduces performance and limits background activity (adds 2-3 hours)
+- Ultra Power Saving Mode: Essential functions only (adds 6-8 hours)
+- Scheduled Power Saving: Automatically enables based on time or battery level
+
+7. CONNECTIVITY
+-----------------
+- 5G: Sub-6GHz and mmWave support
+- WiFi 7 (802.11be): Tri-band support
+- Bluetooth 5.4: LE Audio support
+- NFC: Contactless payments and data transfer
+- UWB (Ultra-Wideband): Precise spatial awareness and device location
+- IR Blaster: Control TVs and appliances
+- USB-C 3.2: 10Gbps data transfer, video output (DisplayPort Alt Mode)
+- Satellite SOS: Emergency messaging in areas without cellular coverage
+
+8. SECURITY FEATURES
+-----------------------
+- Under-display fingerprint sensor (ultrasonic, works with wet fingers)
+- 3D Face Recognition (infrared-based, works in low light)
+- Secure Folder: Encrypted space for private apps and files
+- TechCorp Knox security platform (hardware-level protection)
+- Monthly security updates
+- Find My Device: Remote locate, lock, and erase
+- Privacy Dashboard: Monitor app permissions and data access
+- App sandboxing and permission management
+
+9. DISPLAY SETTINGS
+---------------------
+- Adaptive refresh rate: Automatically adjusts between 1Hz and 120Hz
+- Color modes: Vivid, Natural, Custom (adjustable color temperature and RGB)
+- Always-On Display: Clock, notifications, and widgets on standby screen
+- Blue light filter: Scheduled or manual activation
+- Screen resolution: WQHD+ (3088 x 1440) or FHD+ (2316 x 1080) for battery saving
+- Touch sensitivity: Adjustable for screen protector compatibility
+- One-handed mode: Shrink display for easy single-hand operation
+
+10. STORAGE MANAGEMENT
+-------------------------
+- Internal storage: 256GB / 512GB / 1TB (no microSD expansion)
+- System occupies approximately 25GB
+- Automatic storage optimization with smart cleanup
+- Cloud backup via TechCorp Cloud (5GB free, upgradable to 200GB/$2.99/mo, 2TB/$9.99/mo)
+- USB OTG support for external storage devices
+- File sharing: TechShare (Apple AirDrop equivalent), Bluetooth, WiFi Direct, NFC
+
+11. ACCESSIBILITY FEATURES
+-----------------------------
+- TalkBack screen reader with gesture navigation
+- Voice Access for hands-free control
+- Live Transcribe for real-time speech-to-text
+- Sound Amplifier for hearing assistance
+- Color adjustment and color inversion for visual impairments
+- Magnification gestures for screen zoom
+- Switch Access for alternative input devices
+- Hearing aid compatibility (M3/T4 rating)
+
+12. SOFTWARE UPDATES
+----------------------
+TechCorp Nova X1 is guaranteed to receive:
+- 5 years of major OS updates
+- 6 years of security updates
+
+Updates are delivered over-the-air (OTA). To check for updates: Settings > System > Software Update > Check for Updates.
+
+We recommend keeping your device on the latest software version for optimal performance and security.
+
+13. TROUBLESHOOTING QUICK REFERENCE
+--------------------------------------
+Issue: Device won't turn on
+Solution: Press and hold power button for 15 seconds for forced restart. If unresponsive, charge for at least 30 minutes using wired charger, then retry.
+
+Issue: Touchscreen unresponsive
+Solution: Remove screen protector if recently applied. Try forced restart (Power + Volume Down for 10 seconds). Boot into safe mode to test.
+
+Issue: Battery draining quickly
+Solution: Check battery usage in Settings > Battery. Disable unused features (5G, Bluetooth, Location). Enable Adaptive Battery. Check for rogue apps consuming background power.
+
+Issue: Camera not focusing
+Solution: Clean camera lens. Restart camera app. Clear camera app cache. Check for software updates.
+
+Issue: WiFi connection problems
+Solution: Toggle WiFi off/on. Forget network and reconnect. Reset network settings (Settings > General > Reset > Reset Network Settings). Check router compatibility.
+
+Issue: Device overheating
+Solution: Remove case temporarily. Close resource-intensive apps. Avoid using while charging. Move to cooler environment. If persistent, contact TechCorp Support.
+
+14. TECHNICAL SPECIFICATIONS
+------------------------------
+Processor: Qualcomm Snapdragon 8 Gen 4 (4nm)
+RAM: 12GB LPDDR5X
+Storage: 256GB / 512GB / 1TB UFS 4.0
+Display: 6.7" Dynamic AMOLED 2X, 3088x1440, 120Hz, 2600 nits peak brightness
+Rear Camera: 200MP f/1.7 OIS + 50MP f/2.2 ultrawide + 30MP f/2.4 3x telephoto OIS
+Front Camera: 32MP f/2.2 under-display
+Battery: 5500mAh, 45W wired, 15W wireless, 5W reverse wireless
+OS: TechOS 6.0 (Android 16-based)
+Dimensions: 162.3 x 76.2 x 7.6 mm
+Weight: 195g
+Water Resistance: IP68
+Colors: Obsidian Black, Lunar Silver, Ocean Blue, Forest Green
+
+15. SAFETY INFORMATION
+------------------------
+- Do not disassemble or modify the device
+- Use only TechCorp-approved chargers and accessories
+- Keep away from strong magnetic fields
+- Do not expose to extreme temperatures (below -4°F/-20°C or above 113°F/45°C)
+- Discontinue use and contact support if the battery swells
+- Contains small parts; keep away from children under 3 years
+- SAR values comply with FCC and international standards

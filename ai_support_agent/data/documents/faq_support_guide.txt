@@ -1,0 +1,211 @@
+TECHCORP GLOBAL — FREQUENTLY ASKED QUESTIONS (FAQ)
+=====================================================
+Document Version: 6.1 | Effective Date: January 1, 2026 | Department: Customer Service
+
+TABLE OF CONTENTS
+-----------------
+1. General Questions
+2. Ordering and Payment
+3. Shipping and Delivery
+4. Returns and Refunds
+5. Warranty and Repairs
+6. Product Questions
+7. Account Questions
+8. Subscription and Billing
+9. Technical Support
+10. Enterprise and Business
+
+1. GENERAL QUESTIONS
+----------------------
+
+Q: What is TechCorp Global?
+A: TechCorp Global is a leading technology company that designs, manufactures, and sells premium consumer electronics including smartphones, laptops, tablets, smart home devices, and professional equipment. Founded in 2010, we serve over 50 million customers worldwide across 120+ countries.
+
+Q: Where is TechCorp Global headquartered?
+A: Our headquarters is located at 500 Innovation Drive, Suite 200, San Francisco, CA 94105, USA. We have regional offices in London (UK), Tokyo (Japan), Berlin (Germany), and Sydney (Australia).
+
+Q: How do I contact TechCorp Global customer support?
+A: You can reach us through multiple channels:
+- Phone: 1-800-TECH-CORP (1-800-832-4267), available Mon-Fri 8AM-8PM EST, Sat 9AM-5PM EST
+- Email: support@techcorp-global.com (response within 24 hours)
+- Live Chat: www.techcorp-global.com (available 24/7)
+- Social Media: @TechCorpSupport on Twitter/X, Facebook, and Instagram
+- Community Forums: community.techcorp-global.com
+- In-Store: Visit any TechCorp Global retail location
+
+Q: Does TechCorp have physical retail stores?
+A: Yes, TechCorp Global operates over 200 retail stores across North America, Europe, and Asia-Pacific. Find your nearest store at www.techcorp-global.com/stores.
+
+Q: What are TechCorp Global's business hours?
+A: Online store: Open 24/7. Customer support: Mon-Fri 8AM-8PM EST, Sat 9AM-5PM EST. Retail stores: Hours vary by location, typically Mon-Sat 10AM-9PM, Sun 11AM-6PM.
+
+2. ORDERING AND PAYMENT
+--------------------------
+
+Q: How do I place an order?
+A: Visit www.techcorp-global.com, add items to your cart, proceed to checkout, enter shipping and payment information, and confirm your order. You'll receive an order confirmation email within minutes.
+
+Q: What payment methods do you accept?
+A: We accept Visa, Mastercard, American Express, Discover, PayPal, TechCorp Store Credit, Gift Cards, Apple Pay, Google Pay, bank transfer (ACH), and cryptocurrency (Bitcoin, Ethereum) via BitPay. Enterprise customers can also use invoice billing.
+
+Q: Can I modify or cancel my order after placing it?
+A: Orders can be modified or cancelled within 1 hour of placement if they haven't entered the fulfillment process. After 1 hour or once processing begins, modifications are not possible. Contact customer support immediately for assistance.
+
+Q: Do you offer financing or installment plans?
+A: Yes! TechCorp PayFlex allows you to split purchases over 6, 12, or 24 months with 0% APR for qualified customers. Apply at checkout. Credit check required. Available for orders over $200.
+
+Q: Is my payment information secure?
+A: Absolutely. We use AES-256 encryption, tokenize all card data, and are PCI DSS Level 1 compliant. We also support 3D Secure 2.0 for additional authentication on online transactions.
+
+Q: Do you offer student or educational discounts?
+A: Yes, verified students and educators receive up to 15% off select products. Verify your status at www.techcorp-global.com/education. Military personnel and first responders also receive special pricing.
+
+Q: How do I use a promo code or gift card?
+A: Enter your promo code or gift card number in the "Promo Code" field at checkout. Only one promo code can be applied per order. Multiple gift cards can be used on a single order.
+
+3. SHIPPING AND DELIVERY
+---------------------------
+
+Q: How long does shipping take?
+A: Standard shipping: 5-7 business days. Expedited: 2-3 business days. Overnight: 1 business day. Same-day: Available in select metro areas for orders placed before 10 AM local time. Economy: 7-12 business days.
+
+Q: Is free shipping available?
+A: Yes, free standard shipping is available on all domestic orders over $50. TechCorp Premium members receive free expedited shipping, and Premium Plus members receive free overnight shipping on all orders.
+
+Q: Do you ship internationally?
+A: Yes, we ship to over 120 countries. International shipping rates and delivery times are calculated at checkout. Standard international shipping takes 10-21 business days, expedited 5-10 business days.
+
+Q: How do I track my order?
+A: Log in to your TechCorp account, go to Order History, and click Track Shipment. You'll also receive tracking information via email when your order ships. SMS tracking is available if enabled in your account settings.
+
+Q: What if my package is lost or damaged?
+A: Contact Customer Service within 30 days for lost packages or 48 hours for damaged packages. We'll initiate a carrier investigation and provide a replacement or refund once the investigation is complete.
+
+Q: Can I change my shipping address after ordering?
+A: Address changes are possible within 1 hour of ordering and before the order enters fulfillment. After shipping, a redirect fee of $10 may apply. Contact customer support for assistance.
+
+4. RETURNS AND REFUNDS
+-------------------------
+
+Q: What is your return policy?
+A: Physical products can be returned within 30 days of purchase (60 days for Premium members). Products must be in original packaging, unused, and in resalable condition. Digital products have a 14-day return window.
+
+Q: How do I initiate a return?
+A: Log in to your account, go to Order History, select the order, click Request Refund, and follow the instructions. You'll receive a prepaid return shipping label via email.
+
+Q: How long does a refund take?
+A: After we receive and inspect the return, refunds are processed within 5-10 business days for credit/debit cards, 3-5 business days for PayPal, and immediately for store credit.
+
+Q: Can I exchange a product instead of returning it?
+A: Yes, exchanges are available for a different size, color, or comparable model. Initiate an exchange through your account or contact customer support. If the exchange item costs more, you'll pay the difference.
+
+Q: What items cannot be returned?
+A: Customized/personalized products, activated software licenses, consumed digital content, gift cards, final-sale items, opened consumables, and completed services are non-refundable.
+
+Q: What if I received a defective or damaged product?
+A: Contact us within 48 hours of delivery. We'll provide a prepaid return label and offer a full refund or immediate replacement at no additional cost, regardless of standard return windows.
+
+5. WARRANTY AND REPAIRS
+--------------------------
+
+Q: What warranty coverage comes with my product?
+A: All TechCorp products come with a standard manufacturer's warranty: Smartphones 1 year, Laptops 2 years, Accessories 6 months, Enterprise equipment 3 years. See our full Warranty Policy for details.
+
+Q: How do I file a warranty claim?
+A: Contact TechCorp Support with your serial number and proof of purchase. Our team will troubleshoot the issue, and if covered under warranty, provide repair or replacement instructions including a prepaid shipping label.
+
+Q: Do you offer extended warranties?
+A: Yes, TechCare plans extend your warranty by 1-3 years with additional benefits including accidental damage coverage, priority support, and expedited repairs. Plans start at $49.99.
+
+Q: How long do warranty repairs take?
+A: Standard: 10-14 business days. TechCare Plus: 5-7 business days. TechCare Premium: 3-5 business days. Enterprise with on-site service: 4-24 hours.
+
+Q: Can I transfer my warranty to a new owner?
+A: Standard warranties can be transferred for a $25 fee. The original owner must initiate the transfer from their account. Extended warranty plans (TechCare) are non-transferable.
+
+6. PRODUCT QUESTIONS
+-----------------------
+
+Q: Which smartphone should I choose?
+A: TechCorp offers multiple smartphone tiers:
+- Nova X1 (Flagship): Best camera, highest performance, premium build — $999-$1,499
+- Nova S5 (Mid-range): Excellent value, great camera, solid performance — $499-$699
+- Nova E3 (Budget): Affordable, reliable, essential features — $249-$349
+
+Q: Are TechCorp products compatible with other brands' accessories?
+A: TechCorp devices use standard USB-C for charging and data. They're compatible with Qi2 wireless chargers, standard Bluetooth accessories, and WiFi routers. Some proprietary features (like MagSafe 4 on laptops) require TechCorp-certified accessories.
+
+Q: How often does TechCorp release new products?
+A: Major product refreshes occur annually, typically in September (smartphones) and October (laptops). Mid-cycle updates and new accessory launches happen throughout the year.
+
+Q: Where can I find product specifications?
+A: Detailed specifications are available on each product page at www.techcorp-global.com. Product manuals are available for download at www.techcorp-global.com/manuals.
+
+7. ACCOUNT QUESTIONS
+-----------------------
+
+Q: How do I create a TechCorp account?
+A: Visit www.techcorp-global.com/create-account or sign up from any TechCorp device. You need an email address, and registration is free.
+
+Q: I forgot my password. How do I reset it?
+A: Go to www.techcorp-global.com/reset-password, enter your email, and follow the instructions. You can reset via email link, SMS code, or security questions.
+
+Q: How do I enable two-factor authentication?
+A: Go to Account Settings > Security > Two-Factor Authentication. Choose SMS, authentication app, or hardware key. We strongly recommend enabling 2FA for account security.
+
+Q: How do I delete my TechCorp account?
+A: Go to Account Settings > Privacy > Delete Account. There's a 30-day grace period during which you can reactivate. After 30 days, all data is permanently deleted.
+
+Q: Can I merge multiple TechCorp accounts?
+A: Account merging is available by contacting customer support. One account must be designated as primary. Purchase history and registered devices from both accounts will be consolidated.
+
+8. SUBSCRIPTION AND BILLING
+------------------------------
+
+Q: What subscriptions does TechCorp offer?
+A: TechCorp Premium ($9.99/mo), Premium Plus ($19.99/mo), Cloud Storage (starting at $0.99/mo), TechCare warranty plans, and various software subscriptions.
+
+Q: How do I cancel a subscription?
+A: Go to Account Settings > Subscriptions > [Subscription Name] > Cancel. Benefits continue until the end of the current billing period. No partial refunds for mid-cycle cancellations.
+
+Q: Can I change my subscription plan?
+A: Yes, you can upgrade or downgrade at any time. Upgrades take effect immediately with prorated billing. Downgrades take effect at the next billing cycle.
+
+Q: My payment failed for a subscription. What happens?
+A: We'll retry the payment 3 times over 7 days. You'll receive email notifications for each attempt. If all attempts fail, the subscription is suspended. Update your payment method within 30 days to reactivate without losing data.
+
+Q: Do subscriptions auto-renew?
+A: Yes, all subscriptions auto-renew unless cancelled. You'll receive a reminder email 7 days before each renewal. Annual subscriptions also send a reminder 30 days before renewal.
+
+9. TECHNICAL SUPPORT
+-----------------------
+
+Q: How do I get technical support for my device?
+A: Visit www.techcorp-global.com/support, call 1-800-TECH-CORP, use live chat, or visit a retail store. For guided troubleshooting, try our AI support assistant or refer to the Troubleshooting Guide.
+
+Q: Can I get remote support?
+A: Yes, TechCorp offers secure remote support sessions where a technician can view your screen and provide guided assistance. Available Monday-Friday 8AM-10PM EST, Saturday-Sunday 9AM-6PM EST.
+
+Q: Where can I download software updates?
+A: Updates are delivered over-the-air (OTA) on all devices. Check for updates in Settings > System > Software Update. Alternatively, download from www.techcorp-global.com/updates.
+
+Q: My device is out of warranty. Can I still get it repaired?
+A: Yes, out-of-warranty repairs are available at TechCorp service centers and authorized repair partners. Repair costs vary by device and issue. Get an estimate at www.techcorp-global.com/repair.
+
+10. ENTERPRISE AND BUSINESS
+------------------------------
+
+Q: Does TechCorp offer enterprise solutions?
+A: Yes, TechCorp Enterprise provides volume purchasing, custom configurations, dedicated support, MDM integration, fleet management, and customizable warranty programs.
+
+Q: How do I set up an enterprise account?
+A: Contact enterprise-sales@techcorp-global.com or call 1-800-TECH-BIZ (1-800-832-4249). Our enterprise team will assess your needs and set up a customized account.
+
+Q: Do you offer volume discounts?
+A: Yes, volume pricing is available for orders of 10+ units. Enterprise customers receive customized pricing based on volume, product mix, and contract terms.
+
+Q: Is TechCorp compliant with enterprise security standards?
+A: Yes, TechCorp is SOC 2 Type II certified, ISO 27001 certified, GDPR compliant, HIPAA compliant (for healthcare customers), and FedRAMP authorized (for government customers).
+
+Q: Do you provide employee purchase programs?
+A: Yes, enterprise clients can set up an Employee Purchase Program (EPP) that offers 10-20% discounts to employees. Contact your TechCorp account manager for details.

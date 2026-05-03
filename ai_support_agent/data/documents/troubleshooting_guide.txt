@@ -1,0 +1,330 @@
+TECHCORP GLOBAL — TROUBLESHOOTING GUIDE
+==========================================
+Document Version: 3.3 | Effective Date: January 1, 2026 | Department: Technical Support
+
+TABLE OF CONTENTS
+-----------------
+1. Introduction
+2. Before You Begin
+3. Smartphone Troubleshooting
+4. Laptop Troubleshooting
+5. Connectivity Issues
+6. Account and Software Issues
+7. Peripheral and Accessory Issues
+8. Performance Optimization
+9. Data Recovery
+10. When to Contact Support
+11. Remote Support Sessions
+12. Contact Information
+
+1. INTRODUCTION
+-----------------
+This guide provides comprehensive troubleshooting steps for common issues encountered with TechCorp Global products. Before contacting customer support, we recommend following the relevant troubleshooting steps in this guide, as many issues can be resolved quickly without professional assistance.
+
+Each section is organized by product category and issue type. Follow the steps in order — they progress from simple fixes to more advanced solutions.
+
+2. BEFORE YOU BEGIN
+---------------------
+Before troubleshooting any issue:
+a) Ensure your device is running the latest software version
+b) Back up important data before performing any reset procedures
+c) Note your device model number and serial number (found in Settings > About)
+d) Record any error messages or codes displayed
+e) Note when the issue first occurred and any changes made before it started
+
+GENERAL RESET PROCEDURES:
+- Soft Reset (all devices): Restart the device normally via the power menu
+- Force Restart (smartphones): Press and hold Power + Volume Down for 10 seconds
+- Force Restart (laptops): Press and hold Power for 10 seconds
+- Safe Mode (smartphones): Power off, then hold Power + Volume Down until logo appears
+- Safe Mode (laptops): Restart while holding Shift key
+- Factory Reset: Settings > System > Reset > Factory Reset (WARNING: erases all data)
+
+3. SMARTPHONE TROUBLESHOOTING
+-------------------------------
+3.1 DISPLAY ISSUES
+
+Problem: Screen flickering
+Steps:
+1. Adjust brightness manually (disable auto-brightness temporarily)
+2. Check for software updates
+3. Boot into Safe Mode to test (if flickering stops, a third-party app is the cause)
+4. Clear display cache: Settings > Apps > System UI > Clear Cache
+5. Perform a factory reset as last resort
+6. If issue persists in Safe Mode, contact support (likely hardware issue)
+
+Problem: Touch screen dead zones
+Steps:
+1. Remove screen protector
+2. Clean screen with microfiber cloth
+3. Run touch screen diagnostic: Settings > About > Diagnostic > Touch Test
+4. Calibrate touch screen: Settings > Display > Touch Sensitivity > Calibrate
+5. Factory reset
+6. Contact support if issue persists
+
+Problem: Screen burn-in
+Steps:
+1. Enable screen saver and reduce screen timeout
+2. Use Dark Mode to reduce OLED stress
+3. Run built-in screen refresh: Settings > Display > Screen Refresh
+4. Reduce brightness to below 70%
+5. Rotate static content regularly
+Note: Mild burn-in may improve over time with varied content display
+
+3.2 AUDIO ISSUES
+
+Problem: No sound or distorted sound
+Steps:
+1. Check volume level and ensure not in Silent or Vibrate mode
+2. Check for debris in speaker grilles (clean with soft brush)
+3. Disable Bluetooth to ensure audio isn't routing to a paired device
+4. Test with headphones to isolate speaker vs. system issue
+5. Clear media storage cache: Settings > Apps > Media Storage > Clear Cache
+6. Test in Safe Mode
+7. Factory reset as last resort
+
+Problem: Microphone not working during calls
+Steps:
+1. Check if a case or accessory is blocking the microphone
+2. Clean microphone openings with compressed air
+3. Test microphone with voice recorder app
+4. Check app permissions: Settings > Privacy > Microphone
+5. Disable noise cancellation temporarily
+6. Boot in Safe Mode and test
+7. Contact support if issue persists
+
+3.3 CAMERA ISSUES
+
+Problem: Camera app crashes or shows black screen
+Steps:
+1. Force close camera app and reopen
+2. Clear camera app cache: Settings > Apps > Camera > Clear Cache
+3. Restart device
+4. Check if another app is using the camera: Settings > Privacy > Camera
+5. Clear camera app data (WARNING: resets camera settings)
+6. Update device software
+7. Factory reset as last resort
+
+Problem: Blurry photos or focus issues
+Steps:
+1. Clean camera lens with microfiber cloth
+2. Check if camera protector is installed correctly (no misalignment)
+3. Tap the subject to set manual focus
+4. Disable any third-party camera filters
+5. Reset camera settings: Camera app > Settings > Reset
+6. Test in Safe Mode
+7. Contact support if issue persists (possible OIS hardware issue)
+
+4. LAPTOP TROUBLESHOOTING
+----------------------------
+4.1 STARTUP ISSUES
+
+Problem: Laptop does not power on
+Steps:
+1. Ensure the power adapter is connected and the LED indicator is lit
+2. Try a different power outlet
+3. Disconnect all external devices
+4. Perform an SMC reset:
+   a. Shut down the laptop
+   b. Disconnect the power adapter
+   c. Wait 15 seconds
+   d. Reconnect the power adapter
+   e. Wait 5 seconds
+   f. Press the power button
+5. Try a NVRAM reset: Restart and hold Option+Command+P+R for 20 seconds
+6. If no response, the battery may be fully depleted — charge for at least 1 hour before retrying
+7. Contact support if the device still does not power on
+
+Problem: Stuck on boot screen or boot loop
+Steps:
+1. Force restart (hold Power for 10 seconds)
+2. Boot into Recovery Mode: Restart and hold Command+R
+3. From Recovery Mode, run Disk Utility > First Aid
+4. If unsuccessful, try Internet Recovery: Restart and hold Option+Command+R
+5. Reinstall the operating system from Recovery Mode (preserves data)
+6. As last resort, erase and reinstall (data loss — backup first if possible)
+
+4.2 PERFORMANCE ISSUES
+
+Problem: System running slowly
+Steps:
+1. Check Activity Monitor for processes using high CPU or memory
+2. Close unnecessary applications and browser tabs
+3. Ensure at least 20% of storage is free (check in Settings > Storage)
+4. Disable startup items: Settings > Users > Login Items
+5. Check thermal mode: Ensure not in Quiet Mode for demanding tasks
+6. Reindex Spotlight: Settings > Spotlight > Rebuild Index
+7. Reset SMC for thermal management issues
+8. Reinstall OS if performance doesn't improve
+
+Problem: Fan running constantly
+Steps:
+1. Check ambient temperature (ensure laptop is in a cool, well-ventilated area)
+2. Check Activity Monitor for CPU-intensive processes
+3. Close resource-hungry applications
+4. Clean air vents with compressed air
+5. Reset SMC
+6. Switch to Balanced or Quiet thermal mode
+7. If fans run at max speed even at idle after SMC reset, contact support
+
+5. CONNECTIVITY ISSUES
+------------------------
+5.1 WiFi Problems
+
+Problem: Cannot connect to WiFi
+Steps:
+1. Toggle WiFi off and on
+2. Restart your device
+3. Restart your router (unplug for 30 seconds, plug back in)
+4. Forget the network and reconnect: Settings > WiFi > [Network] > Forget > Reconnect
+5. Reset network settings: Settings > General > Transfer/Reset > Reset Network Settings
+6. Check for WiFi interference (move closer to router, away from microwaves/Bluetooth devices)
+7. Try connecting to a different WiFi network to test device functionality
+8. Update device firmware and router firmware
+
+Problem: WiFi connected but no internet
+Steps:
+1. Test internet on another device using the same network
+2. Flush DNS cache:
+   - Smartphone: Toggle Airplane Mode on/off
+   - Laptop: Open Terminal > type "sudo dscacheutil -flushcache"
+3. Change DNS server: Settings > WiFi > [Network] > DNS > Set to 8.8.8.8, 8.8.4.4
+4. Disable VPN if active
+5. Contact your Internet Service Provider if issue persists on all devices
+
+5.2 Bluetooth Issues
+
+Problem: Bluetooth device not pairing
+Steps:
+1. Ensure the accessory is in pairing mode (refer to accessory manual)
+2. Toggle Bluetooth off and on
+3. Remove old pairings: Settings > Bluetooth > [Device] > Forget
+4. Restart both devices
+5. Clear Bluetooth cache (smartphones): Settings > Apps > Bluetooth > Clear Cache
+6. Ensure devices are within 10 meters with no obstructions
+7. Reset network settings
+8. Check for firmware updates for the Bluetooth accessory
+
+5.3 Cellular Issues
+
+Problem: No cellular signal or dropped calls
+Steps:
+1. Toggle Airplane Mode on/off
+2. Ensure SIM card is properly seated (remove and reinsert)
+3. Check for carrier updates: Settings > General > About
+4. Reset network settings
+5. Test with a different SIM card to isolate issue
+6. Check carrier coverage map for your area
+7. Contact carrier for account or network issues
+
+6. ACCOUNT AND SOFTWARE ISSUES
+---------------------------------
+Problem: Cannot sign in to TechCorp account
+Steps:
+1. Verify you are using the correct email address
+2. Reset password at www.techcorp-global.com/reset-password
+3. Check for account lockout (5 consecutive failed attempts triggers a 30-minute lockout)
+4. Ensure two-factor authentication device is available
+5. Try signing in from a different device or browser
+6. Clear browser cache and cookies
+7. Contact Account Support at accounts@techcorp-global.com
+
+Problem: App crashes repeatedly
+Steps:
+1. Force close and reopen the app
+2. Clear app cache: Settings > Apps > [App Name] > Clear Cache
+3. Check for app updates in the App Store
+4. Update device OS
+5. Uninstall and reinstall the app
+6. Check device storage (apps may crash if storage is critically low)
+7. Report the issue to the app developer
+
+7. PERIPHERAL AND ACCESSORY ISSUES
+--------------------------------------
+Problem: External display not detected
+Steps:
+1. Check cable connection and try a different port
+2. Verify cable type is compatible (Thunderbolt, HDMI, or USB-C with DisplayPort Alt Mode)
+3. Try a different cable
+4. Check display settings: Settings > Displays > Detect Displays
+5. Reset NVRAM on laptops
+6. Update display firmware if available
+7. Test with a different external display
+
+Problem: External keyboard or mouse not working
+Steps:
+1. For wireless: Check batteries and ensure device is charged
+2. For USB: Try a different USB port
+3. For Bluetooth: Remove pairing and re-pair
+4. Check accessibility settings that may alter input behavior
+5. Test with a different input device
+6. Update device drivers or firmware
+
+8. PERFORMANCE OPTIMIZATION
+------------------------------
+Regular maintenance tasks to keep your TechCorp device running optimally:
+
+WEEKLY:
+- Clear browser cache and temporary files
+- Close unused apps running in the background
+- Review and delete unnecessary photos, videos, and downloads
+
+MONTHLY:
+- Update all apps to the latest versions
+- Check for OS updates
+- Review storage usage and free up space
+- Test battery health: Settings > Battery > Battery Health
+
+QUARTERLY:
+- Review installed apps and remove unused ones
+- Check security settings and update passwords
+- Clean device exterior and ports with appropriate tools
+- Review cloud storage usage and optimize sync settings
+
+9. DATA RECOVERY
+------------------
+If you experience data loss:
+
+RECENT DELETIONS:
+- Check the Recently Deleted folder (retains files for 30 days)
+- Check cloud trash: www.techcorp-global.com/cloud > Trash
+
+BACKUP RESTORATION:
+- Restore from TechCorp Cloud backup: Settings > [Your Name] > Cloud > Manage Backups
+- Restore from local backup (laptops): Use Time Machine backup
+- Selective file recovery: Available through cloud.techcorp-global.com
+
+PROFESSIONAL DATA RECOVERY:
+- For hardware failure or severe data loss, contact TechCorp Data Recovery Services
+- Do NOT attempt to use software recovery tools on physically damaged drives
+- Service fee: Starting at $299 for standard recovery, $599 for complex recovery
+- Turnaround: 5-10 business days (expedited: 2-3 business days, additional $200)
+
+10. WHEN TO CONTACT SUPPORT
+------------------------------
+Contact TechCorp Support if:
+- The issue persists after completing all troubleshooting steps
+- You see hardware damage (cracked screen, swollen battery, liquid indicators triggered)
+- Error messages indicate hardware failure
+- The device is under warranty and the issue appears to be a defect
+- You are unable to access your account after exhausting self-service options
+- You experience a safety concern (overheating, unusual odors, device swelling)
+
+11. REMOTE SUPPORT SESSIONS
+------------------------------
+TechCorp offers remote support sessions where a technician can view your screen and provide guided assistance:
+
+- Available Monday-Friday 8 AM - 10 PM EST, Saturday-Sunday 9 AM - 6 PM EST
+- Schedule via www.techcorp-global.com/support/remote or call 1-800-TECH-CORP
+- Sessions typically last 15-45 minutes
+- Secure screen sharing with end-to-end encryption
+- Technician cannot access files without explicit permission
+- Session recording available upon request
+
+12. CONTACT INFORMATION
+-------------------------
+Technical Support Phone: 1-800-TECH-CORP (1-800-832-4267)
+Email: techsupport@techcorp-global.com
+Live Chat: Available on www.techcorp-global.com (24/7)
+Community Forums: community.techcorp-global.com
+Remote Support: www.techcorp-global.com/support/remote

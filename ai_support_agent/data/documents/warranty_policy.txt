@@ -1,0 +1,201 @@
+TECHCORP GLOBAL — WARRANTY POLICY
+====================================
+Document Version: 5.1 | Effective Date: January 1, 2026 | Department: Quality Assurance
+
+TABLE OF CONTENTS
+-----------------
+1. Overview
+2. Standard Warranty Coverage
+3. Extended Warranty Plans
+4. What Is Covered
+5. What Is Not Covered
+6. How to File a Warranty Claim
+7. Warranty Repair Process
+8. Replacement Policy Under Warranty
+9. Warranty Transfer
+10. International Warranty
+11. Enterprise Warranty Programs
+12. Contact Information
+
+1. OVERVIEW
+-----------
+TechCorp Global stands behind the quality and reliability of every product we sell. Our warranty program provides comprehensive coverage against manufacturing defects and hardware failures, giving you peace of mind with every purchase.
+
+This warranty is provided in addition to your statutory rights as a consumer. Nothing in this warranty policy limits or affects your legal rights under applicable consumer protection laws.
+
+All TechCorp Global products come with a standard manufacturer's warranty. Extended warranty plans are available for additional coverage and benefits.
+
+2. STANDARD WARRANTY COVERAGE
+-------------------------------
+Standard warranty periods by product category:
+
+- Smartphones: 1 year from date of purchase
+- Laptops and Computers: 2 years from date of purchase
+- Tablets: 1 year from date of purchase
+- Accessories (keyboards, mice, chargers): 6 months from date of purchase
+- Smart Home Devices: 1 year from date of purchase
+- Enterprise Servers and Networking Equipment: 3 years from date of purchase
+- Monitors and Displays: 2 years from date of purchase (includes dead pixel coverage after 5+ dead pixels)
+- Audio Equipment: 1 year from date of purchase
+- Wearable Devices: 1 year from date of purchase
+- Printers and Scanners: 1 year from date of purchase
+
+The warranty period begins on the date of purchase as indicated on the original receipt or order confirmation.
+
+3. EXTENDED WARRANTY PLANS
+----------------------------
+TechCorp Global offers three tiers of extended warranty:
+
+a) TECHCARE BASIC ($49.99 - $99.99)
+   - Extends standard warranty by 1 additional year
+   - Covers manufacturing defects and hardware failures
+   - Standard repair turnaround (10-14 business days)
+   - Phone and email support
+   - Available for purchase within 30 days of product purchase
+
+b) TECHCARE PLUS ($99.99 - $199.99)
+   - Extends standard warranty by 2 additional years
+   - Covers manufacturing defects, hardware failures, and accidental damage (1 claim per year)
+   - Expedited repair turnaround (5-7 business days)
+   - Priority phone, email, and chat support
+   - Includes one free battery replacement (for applicable devices)
+   - Available for purchase within 30 days of product purchase
+
+c) TECHCARE PREMIUM ($199.99 - $399.99)
+   - Extends standard warranty by 3 additional years
+   - Covers manufacturing defects, hardware failures, accidental damage (2 claims per year), and theft protection
+   - Express repair turnaround (3-5 business days) with loaner device option
+   - 24/7 dedicated phone support with priority queue
+   - Includes two free battery replacements
+   - Annual device health check and optimization
+   - Available for purchase within 60 days of product purchase
+
+Extended warranty plans can be purchased at the time of product purchase or within the specified enrollment window. Plans cannot be purchased after the enrollment window has closed.
+
+4. WHAT IS COVERED
+--------------------
+The standard warranty covers:
+
+- Manufacturing defects in materials and workmanship
+- Hardware component failures under normal use conditions
+- Battery defects (battery capacity falling below 80% within warranty period)
+- Display defects (dead pixels exceeding manufacturer tolerance)
+- Connectivity issues caused by hardware failure (WiFi, Bluetooth, cellular)
+- Charging port defects
+- Speaker and microphone hardware failures
+- Sensor malfunctions (accelerometer, gyroscope, proximity sensor)
+- Software issues directly caused by hardware defects
+- Motherboard and processor failures
+- Storage drive failures (SSD, HDD)
+- RAM defects
+- Power supply unit failures
+
+5. WHAT IS NOT COVERED
+------------------------
+The following are excluded from standard warranty coverage:
+
+- Physical damage from drops, impacts, or crushing
+- Water or liquid damage (unless device is rated for water resistance and damage occurred within rated parameters)
+- Damage from unauthorized repairs or modifications
+- Damage from use with non-TechCorp approved accessories
+- Cosmetic damage (scratches, dents) that does not affect functionality
+- Software issues not caused by hardware defects
+- Virus or malware damage
+- Damage from power surges or electrical events (unless connected to TechCorp surge protector)
+- Normal wear and tear
+- Theft or loss
+- Damage from natural disasters
+- Products with tampered or removed serial numbers
+- Products purchased from unauthorized resellers
+- Consumable parts (screen protectors, stylus tips, printer cartridges)
+- Damage resulting from failure to follow product instructions
+
+6. HOW TO FILE A WARRANTY CLAIM
+----------------------------------
+Step 1: Verify your product is within the warranty period by checking your order history at www.techcorp-global.com/account
+Step 2: Contact TechCorp Support via phone (1-800-TECH-CORP), email (warranty@techcorp-global.com), or live chat
+Step 3: Provide your product serial number, proof of purchase, and a detailed description of the issue
+Step 4: Our support team will attempt to resolve the issue via troubleshooting
+Step 5: If the issue cannot be resolved remotely, a warranty claim will be created
+Step 6: You will receive a prepaid shipping label and instructions for sending the product for repair
+Step 7: Ship the product using the provided label within 14 days
+Step 8: Receive repair status updates via email throughout the process
+Step 9: Repaired or replaced product will be shipped back to you
+
+IMPORTANT: Do not send products for warranty service without first obtaining a Return Merchandise Authorization (RMA) number. Products received without an RMA number may be refused or delayed.
+
+7. WARRANTY REPAIR PROCESS
+-----------------------------
+Once your product is received at our service center:
+
+- Initial inspection: 1-2 business days
+- Diagnostic testing: 1-3 business days
+- Repair execution: 3-7 business days
+- Quality assurance testing: 1-2 business days
+- Return shipping: 2-5 business days
+
+Total estimated turnaround: 10-14 business days (standard), 5-7 business days (TechCare Plus), 3-5 business days (TechCare Premium)
+
+Repairs are performed using genuine TechCorp parts. Repaired products retain their original warranty coverage for the remainder of the warranty period, or 90 days from repair completion, whichever is longer.
+
+If a product cannot be repaired, TechCorp Global will provide a replacement unit of equal or greater value at no cost.
+
+8. REPLACEMENT POLICY UNDER WARRANTY
+---------------------------------------
+Products may be replaced rather than repaired under the following conditions:
+
+- The product has the same defect recur three or more times
+- The repair cost exceeds 70% of the product's current retail value
+- Replacement parts are no longer available
+- The product is within 30 days of purchase (immediate replacement)
+- The product poses a safety concern
+
+Replacement products come with a new warranty period equal to the original warranty length or the remaining warranty period, whichever is longer.
+
+Replaced products become the property of TechCorp Global. Customer data should be backed up before returning any product for service.
+
+9. WARRANTY TRANSFER
+----------------------
+Standard warranties are transferable to new owners under the following conditions:
+
+- The product must still be within the original warranty period
+- The original purchaser must initiate the transfer via their TechCorp account
+- The new owner must create a TechCorp Global account and register the product
+- A warranty transfer fee of $25 applies for consumer products
+- Enterprise warranties are generally non-transferable unless specified in the enterprise agreement
+- Transfer must be completed within 30 days of ownership change
+
+Extended warranty plans (TechCare) are non-transferable.
+
+10. INTERNATIONAL WARRANTY
+----------------------------
+TechCorp Global products come with international warranty coverage in all countries where TechCorp has authorized service centers. However:
+
+- Warranty service will be provided using locally available parts and standards
+- Products purchased in one region and serviced in another may have different repair timelines
+- Voltage-related issues from using products in countries with different electrical standards are not covered
+- Shipping costs for international warranty claims may apply
+- Some extended warranty features may not be available in all countries
+
+A list of authorized international service centers is available at www.techcorp-global.com/service-centers.
+
+11. ENTERPRISE WARRANTY PROGRAMS
+-----------------------------------
+Enterprise customers have access to specialized warranty programs:
+
+- On-site repair service (technician dispatched to your location within 4-24 hours)
+- Hot-swap replacement (replacement device shipped before defective unit is returned)
+- Dedicated warranty support line with guaranteed response times
+- Fleet health monitoring and proactive failure detection
+- Customizable warranty terms based on deployment requirements
+- Volume warranty pricing
+- Asset management and warranty tracking portal
+
+Contact enterprise-support@techcorp-global.com for enterprise warranty information.
+
+12. CONTACT INFORMATION
+-------------------------
+Warranty Support Phone: 1-800-TECH-WARR (1-800-832-4927)
+Email: warranty@techcorp-global.com
+Live Chat: Available on www.techcorp-global.com (24/7)
+Service Center Locator: www.techcorp-global.com/service-centers

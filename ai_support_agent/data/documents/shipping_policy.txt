@@ -1,0 +1,239 @@
+TECHCORP GLOBAL — SHIPPING POLICY
+===================================
+Document Version: 3.8 | Effective Date: January 1, 2026 | Department: Logistics
+
+TABLE OF CONTENTS
+-----------------
+1. Overview
+2. Domestic Shipping Options
+3. International Shipping
+4. Order Processing Times
+5. Shipping Rates and Fees
+6. Order Tracking
+7. Delivery Attempts and Missed Deliveries
+8. Shipping Restrictions
+9. Address Requirements
+10. Lost or Damaged Shipments
+11. Expedited and Same-Day Delivery
+12. Enterprise and Bulk Shipping
+13. Holiday Shipping Schedule
+14. Contact Information
+
+1. OVERVIEW
+-----------
+TechCorp Global is dedicated to providing reliable and efficient shipping services for all orders. We partner with leading shipping carriers including FedEx, UPS, USPS, and DHL to ensure timely delivery of your products. This policy outlines our shipping procedures, timelines, rates, and requirements.
+
+All orders are processed and shipped from our distribution centers located in San Francisco (CA), Dallas (TX), and Atlanta (GA). International orders may also ship from our distribution center in Amsterdam, Netherlands.
+
+We strive to dispatch all orders within 1-2 business days of order confirmation. Actual delivery times depend on the shipping method selected and the destination address.
+
+2. DOMESTIC SHIPPING OPTIONS
+------------------------------
+TechCorp Global offers the following domestic shipping options within the United States:
+
+a) STANDARD SHIPPING (5-7 business days)
+   - Available for all eligible products
+   - Free for orders over $50
+   - $5.99 flat rate for orders under $50
+   - Tracking number provided via email
+
+b) EXPEDITED SHIPPING (2-3 business days)
+   - Available for all eligible products
+   - $12.99 flat rate regardless of order value
+   - Tracking number with real-time updates
+   - Signature may be required for orders over $200
+
+c) OVERNIGHT SHIPPING (1 business day)
+   - Available for orders placed before 2:00 PM EST
+   - $24.99 flat rate
+   - Available to addresses within the contiguous 48 states
+   - Not available for oversized items or hazardous materials
+   - Guaranteed delivery by end of next business day
+
+d) SAME-DAY DELIVERY (select metro areas)
+   - Available in: San Francisco, Los Angeles, New York City, Chicago, Dallas, Atlanta, Seattle, Miami
+   - Orders must be placed before 10:00 AM local time
+   - $34.99 flat rate
+   - Delivered by 8:00 PM local time
+   - Available only for in-stock items shipping from local distribution center
+
+e) ECONOMY SHIPPING (7-12 business days)
+   - $3.99 flat rate
+   - Available for non-urgent orders
+   - Limited tracking information
+   - Not available for fragile or high-value items
+
+3. INTERNATIONAL SHIPPING
+----------------------------
+TechCorp Global ships to over 120 countries worldwide. International shipping options include:
+
+a) STANDARD INTERNATIONAL (10-21 business days)
+   - Rates calculated at checkout based on destination and package weight
+   - Tracking available for most destinations
+   - Customs duties and import taxes are the responsibility of the recipient
+   - TechCorp Global is not responsible for delays caused by customs processing
+
+b) EXPEDITED INTERNATIONAL (5-10 business days)
+   - Available to select countries
+   - Full tracking with real-time updates
+   - Rates calculated at checkout
+   - Priority customs processing
+
+c) EXPRESS INTERNATIONAL (2-5 business days)
+   - Available via DHL Express and FedEx International Priority
+   - Full tracking with guaranteed delivery dates
+   - Premium rates apply
+   - Best option for time-sensitive international orders
+
+RESTRICTED INTERNATIONAL DESTINATIONS: Due to regulatory requirements, TechCorp Global cannot ship to certain countries or regions. A current list of restricted destinations is available at www.techcorp-global.com/shipping-restrictions.
+
+4. ORDER PROCESSING TIMES
+----------------------------
+Orders are processed during business days (Monday through Friday, excluding federal holidays).
+
+- Standard orders: Processed within 1-2 business days
+- Customized products: Processed within 3-5 business days
+- Pre-order items: Shipped on or before the announced release date
+- Backordered items: Shipped within 2-4 weeks (customers notified of expected date)
+- Enterprise bulk orders: Processing times vary (typically 3-7 business days)
+
+Orders placed after 5:00 PM EST will be processed the following business day. Orders placed on weekends or holidays will be processed on the next business day.
+
+5. SHIPPING RATES AND FEES
+-----------------------------
+Shipping rates are determined by the following factors:
+- Shipping method selected
+- Package weight and dimensions
+- Destination address
+- Product type and handling requirements
+
+FREE SHIPPING PROMOTIONS:
+- All domestic orders over $50 qualify for free standard shipping
+- TechCorp Premium members receive free expedited shipping on all orders
+- Enterprise customers receive negotiated shipping rates per their agreement
+- Promotional free shipping offers may apply during special events
+
+OVERSIZED ITEMS: Products exceeding 70 lbs or 130 inches (length + girth) may incur additional surcharges. Affected customers will be contacted before shipment.
+
+6. ORDER TRACKING
+------------------
+All shipments (except Economy) include tracking information. To track your order:
+
+Step 1: Log in to your TechCorp Global account
+Step 2: Navigate to "Order History"
+Step 3: Click on the order number
+Step 4: Click "Track Shipment" to view real-time tracking information
+
+Alternatively, use the tracking number provided in your shipping confirmation email on the carrier's website.
+
+TRACKING NOTIFICATIONS: Customers will receive email notifications at the following milestones:
+- Order confirmed
+- Order shipped (with tracking number)
+- Out for delivery
+- Delivered
+
+SMS tracking notifications are available for customers who opt in via their account settings.
+
+7. DELIVERY ATTEMPTS AND MISSED DELIVERIES
+---------------------------------------------
+Shipping carriers typically make up to 3 delivery attempts before returning the package.
+
+- After the first missed delivery, a door tag with instructions will be left
+- Customers can reschedule delivery or arrange pickup at a local carrier facility
+- Packages not claimed within 7 business days will be returned to TechCorp Global
+- Return shipping costs for undelivered packages may be deducted from any refund
+- Customers may authorize signature-free delivery through their carrier account
+
+For high-value orders (over $500), signature is required and cannot be waived.
+
+8. SHIPPING RESTRICTIONS
+--------------------------
+The following restrictions apply to shipping:
+
+- Lithium battery products (smartphones, laptops) must ship via ground transportation
+- Hazardous materials cannot be shipped via air freight
+- Certain products may be restricted in specific states or countries
+- PO Boxes: Standard and Economy shipping only (no expedited or overnight)
+- APO/FPO addresses: Standard shipping only (10-21 business days)
+- Freight items (large appliances, furniture) require special scheduling
+
+9. ADDRESS REQUIREMENTS
+--------------------------
+To ensure successful delivery:
+
+- Provide a complete street address (no abbreviations for street type)
+- Include apartment, suite, or unit numbers where applicable
+- Verify city, state, and ZIP code accuracy
+- For business addresses, include company name and attention line
+- International orders must include full postal code and country
+
+TechCorp Global is not responsible for delays or misdeliveries caused by incorrect or incomplete address information. Address changes after an order has shipped may incur a $10 redirect fee.
+
+10. LOST OR DAMAGED SHIPMENTS
+-------------------------------
+If your shipment is lost or arrives damaged:
+
+LOST PACKAGES:
+- Contact Customer Service within 30 days of the expected delivery date
+- We will initiate a trace with the shipping carrier
+- If the package cannot be located within 10 business days, a replacement or full refund will be issued
+- Packages marked as "delivered" but not received should be reported within 48 hours
+
+DAMAGED PACKAGES:
+- Document the damage with photos before discarding packaging
+- Contact Customer Service within 48 hours of delivery
+- A prepaid return label will be provided
+- Replacement or refund will be processed upon carrier inspection
+- Do not discard damaged products until instructed by Customer Service
+
+11. EXPEDITED AND SAME-DAY DELIVERY
+--------------------------------------
+For time-critical orders, our expedited and same-day options provide guaranteed delivery windows.
+
+SAME-DAY DELIVERY DETAILS:
+- Orders placed before 10:00 AM local time in eligible metro areas
+- Delivery between 2:00 PM and 8:00 PM local time
+- Real-time tracking with driver location
+- Contactless delivery option available
+- $34.99 flat rate per order
+- Available for items under 50 lbs
+
+HOLIDAY SAME-DAY: Same-day delivery is not available on federal holidays, Thanksgiving Day, Christmas Day, or New Year's Day.
+
+12. ENTERPRISE AND BULK SHIPPING
+-----------------------------------
+Enterprise customers benefit from customized shipping solutions:
+
+- Dedicated account manager for shipping coordination
+- Volume-based rate discounts (up to 40% off standard rates)
+- Scheduled recurring shipments
+- White-label shipping (TechCorp packaging removed)
+- Integration with enterprise procurement systems
+- Consolidated shipments for multi-location deliveries
+- Priority processing and fulfillment
+
+Contact enterprise-sales@techcorp-global.com for custom shipping agreements.
+
+13. HOLIDAY SHIPPING SCHEDULE
+-------------------------------
+During the holiday season (November 15 through December 31), the following adjusted schedules apply:
+
+- Standard shipping: Add 2-3 additional business days
+- Expedited shipping: Add 1 additional business day
+- Overnight shipping: No change (order by 12:00 PM EST for next-day)
+- Same-day delivery: Available until December 23
+
+HOLIDAY SHIPPING DEADLINES (for Christmas delivery):
+- Economy: Order by December 5
+- Standard: Order by December 12
+- Expedited: Order by December 18
+- Overnight: Order by December 22
+- Same-day: Order by December 23 (eligible areas only)
+
+14. CONTACT INFORMATION
+-------------------------
+Shipping Support Phone: 1-800-TECH-SHIP (1-800-832-4744)
+Email: shipping@techcorp-global.com
+Live Chat: Available on www.techcorp-global.com (24/7)
+
+For enterprise shipping inquiries: enterprise-shipping@techcorp-global.com

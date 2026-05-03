@@ -1,0 +1,289 @@
+TECHCORP GLOBAL — SUBSCRIPTION AND BILLING POLICY
+=====================================================
+Document Version: 3.5 | Effective Date: January 1, 2026 | Department: Finance
+
+TABLE OF CONTENTS
+-----------------
+1. Overview
+2. Available Subscriptions
+3. Subscription Enrollment
+4. Billing Cycle and Payment
+5. Price Changes
+6. Upgrading and Downgrading
+7. Subscription Cancellation
+8. Refund Policy for Subscriptions
+9. Free Trials
+10. Family and Shared Subscriptions
+11. Enterprise Subscriptions
+12. Payment Failures and Suspension
+13. Taxes and Fees
+14. Promotional Pricing
+15. Contact Information
+
+1. OVERVIEW
+-----------
+TechCorp Global offers a range of subscription services designed to enhance your TechCorp experience. This policy outlines the terms, billing procedures, and management options for all TechCorp subscription products.
+
+By subscribing to any TechCorp service, you agree to the terms outlined in this policy as well as the TechCorp Global Terms of Service. Subscriptions are recurring charges billed automatically to your selected payment method unless cancelled.
+
+2. AVAILABLE SUBSCRIPTIONS
+-----------------------------
+
+a) TECHCORP CLOUD STORAGE
+   - Free: 5GB (included with account)
+   - Basic: 50GB — $0.99/month or $9.99/year
+   - Standard: 200GB — $2.99/month or $29.99/year
+   - Premium: 2TB — $9.99/month or $99.99/year
+   - Family: 2TB shared (up to 6 members) — $14.99/month or $149.99/year
+
+b) TECHCORP PREMIUM MEMBERSHIP
+   - Premium: $9.99/month or $99/year
+   - Premium Plus: $19.99/month or $199/year
+
+c) TECHCARE WARRANTY PLANS
+   - TechCare Basic: $49.99 - $99.99 (one-time payment per device)
+   - TechCare Plus: $99.99 - $199.99 (one-time payment per device)
+   - TechCare Premium: $199.99 - $399.99 (one-time payment per device)
+
+d) TECHCORP SOFTWARE SUBSCRIPTIONS
+   - TechOffice Suite: $6.99/month or $69.99/year
+   - TechCreative Suite: $14.99/month or $149.99/year
+   - TechDev Professional: $9.99/month or $99.99/year
+   - TechSecurity+: $4.99/month or $49.99/year
+
+e) ENTERPRISE SUBSCRIPTIONS
+   - Enterprise MDM: Custom pricing
+   - Enterprise Support Tiers: $15-$50/device/month (see Enterprise Support Policy)
+   - Enterprise Cloud: Custom storage at volume pricing
+
+3. SUBSCRIPTION ENROLLMENT
+-----------------------------
+To subscribe to a TechCorp service:
+
+Step 1: Log in to your TechCorp account at www.techcorp-global.com
+Step 2: Navigate to the subscription you want (Settings > Subscriptions or the specific product page)
+Step 3: Select your plan (monthly or annual)
+Step 4: Enter or confirm your payment method
+Step 5: Review the terms and confirm your subscription
+Step 6: You'll receive a confirmation email with subscription details
+
+BUNDLED SUBSCRIPTIONS:
+- TechCorp One ($24.99/month): Includes Premium membership + TechOffice Suite + 200GB Cloud
+- TechCorp One Pro ($39.99/month): Includes Premium Plus + TechCreative Suite + 2TB Cloud + TechSecurity+
+- Bundles offer 20-35% savings compared to individual subscriptions
+
+4. BILLING CYCLE AND PAYMENT
+-------------------------------
+
+BILLING DATES:
+- Monthly subscriptions: Billed on the same date each month (e.g., subscribed on March 15, billed on the 15th of each month)
+- Annual subscriptions: Billed on the anniversary date of enrollment
+- If the billing date doesn't exist in a month (e.g., 31st), billing occurs on the last day of that month
+
+PAYMENT METHODS:
+- Credit cards (Visa, Mastercard, American Express, Discover)
+- Debit cards
+- PayPal
+- Bank account (ACH)
+- TechCorp Store Credit (auto-applied before other payment methods)
+- Apple Pay / Google Pay (on compatible devices)
+
+BILLING NOTIFICATIONS:
+- 7 days before renewal: Upcoming renewal reminder email
+- 30 days before annual renewal: Early reminder with option to cancel or change plan
+- Day of billing: Payment confirmation or failure notification
+- Receipts available in Account Settings > Subscriptions > Billing History
+
+5. PRICE CHANGES
+-------------------
+TechCorp reserves the right to adjust subscription prices. When price changes occur:
+
+- Existing subscribers will be notified at least 30 days before the change takes effect
+- Annual subscribers are protected at their current rate until their next renewal date
+- Monthly subscribers may see the new price at the next billing cycle after the 30-day notice period
+- Subscribers always have the option to cancel before a price increase takes effect
+- Price decreases are applied automatically at the next billing cycle
+- Grandfathered rates may be available for long-term subscribers (3+ years) at TechCorp's discretion
+
+6. UPGRADING AND DOWNGRADING
+-------------------------------
+
+UPGRADING:
+- Upgrades take effect immediately
+- Prorated billing: You pay the difference for the remaining days in your current billing cycle
+- Annual-to-annual upgrades are prorated based on remaining months
+- All features of the new plan are available immediately
+
+DOWNGRADING:
+- Downgrades take effect at the end of the current billing period
+- You retain access to higher-tier features until the current period ends
+- Data exceeding the new plan's limits (e.g., cloud storage) will not be deleted automatically
+- You'll be notified to manage data exceeding the new plan's limits within 90 days
+- After 90 days, data may be archived (retrievable for 1 year) and eventually deleted
+
+SWITCHING BETWEEN MONTHLY AND ANNUAL:
+- Monthly to annual: Effective immediately, prorated credit for remaining monthly period applied
+- Annual to monthly: Takes effect at the end of the current annual period; no prorated refund for remaining annual period
+
+7. SUBSCRIPTION CANCELLATION
+-------------------------------
+To cancel a subscription:
+
+Step 1: Go to Account Settings > Subscriptions
+Step 2: Select the subscription you want to cancel
+Step 3: Click "Cancel Subscription"
+Step 4: Select your reason for cancellation (optional but appreciated)
+Step 5: Confirm cancellation
+
+CANCELLATION TERMS:
+- Cancellation takes effect at the end of the current billing period
+- You retain access to subscription benefits until the period ends
+- No partial refunds for unused portions of the billing period (exceptions apply — see Refund Policy for Subscriptions)
+- Cancelled subscriptions can be reactivated within 30 days without losing data or settings
+- After 30 days, data associated with the subscription may begin the archival process
+- After 90 days, archived data may be permanently deleted
+
+8. REFUND POLICY FOR SUBSCRIPTIONS
+--------------------------------------
+Monthly Subscriptions:
+- Refund available within 48 hours of charge if no subscription features were used during that billing cycle
+- No refund after 48 hours or after using subscription features
+
+Annual Subscriptions:
+- Full refund within 14 days of initial purchase or renewal if subscription features haven't been used
+- Prorated refund within 30 days of initial purchase based on unused months
+- No refund after 30 days from initial purchase or renewal date
+- Exception: If TechCorp discontinues a service, affected subscribers will receive a prorated refund for the remaining period
+
+First-Time Subscribers:
+- Special 30-day satisfaction guarantee for first-time subscribers
+- Full refund if cancelled within 30 days of initial subscription, regardless of usage
+- This guarantee applies once per customer per subscription type
+
+9. FREE TRIALS
+-----------------
+TechCorp offers free trials for select subscription services:
+
+AVAILABLE TRIALS:
+- TechCorp Premium: 7-day free trial
+- TechCorp Cloud Premium: 30-day free trial
+- TechOffice Suite: 14-day free trial
+- TechCreative Suite: 14-day free trial
+- TechCorp One Bundle: 7-day free trial
+
+TRIAL TERMS:
+- One free trial per customer per service (determined by account and payment method)
+- Payment method required to start a trial (not charged during trial period)
+- Full access to all features during the trial period
+- Automatic conversion to paid subscription at trial end unless cancelled
+- Cancellation available at any time during the trial at no charge
+- Reminder email sent 2 days before trial expires
+
+10. FAMILY AND SHARED SUBSCRIPTIONS
+---------------------------------------
+Select subscriptions support family sharing:
+
+SHAREABLE SUBSCRIPTIONS:
+- TechCorp Cloud Family Plan (dedicated family plan required)
+- TechCorp Premium and Premium Plus (shared with up to 5 family members)
+- TechOffice Suite Family (up to 6 users)
+- TechCorp One Bundle (shared with up to 5 family members)
+
+FAMILY SHARING RULES:
+- The subscription owner (organizer) is responsible for payment
+- Each family member has their own private account and storage space
+- The organizer can manage family members and permissions
+- Family members must be in the same country/region
+- Children under 13 require parental consent (under 16 in EU)
+- Removing a family member revokes their access immediately
+- If the organizer cancels, all family members lose access at the end of the billing period
+
+11. ENTERPRISE SUBSCRIPTIONS
+-------------------------------
+Enterprise subscriptions have specific terms:
+
+BILLING OPTIONS:
+- Monthly per-device billing
+- Annual contract with monthly payments
+- Annual contract with upfront payment (5% discount)
+- Multi-year contracts available (10-20% discount)
+- Custom billing schedules for large deployments
+
+ENTERPRISE-SPECIFIC TERMS:
+- Minimum 10-device commitment for enterprise pricing
+- Volume discounts applied automatically:
+  * 10-99 devices: Standard enterprise pricing
+  * 100-499 devices: 10% volume discount
+  * 500-999 devices: 15% volume discount
+  * 1,000+ devices: 20% volume discount (custom pricing available)
+- Net 30 payment terms (Net 60 available for qualifying organizations)
+- Dedicated invoice portal at enterprise.techcorp-global.com/billing
+- Purchase order (PO) and procurement system integration available
+
+CONTRACT RENEWAL:
+- Auto-renewal with 60-day advance notice
+- Rate lock guaranteed for the duration of multi-year contracts
+- Renewal negotiations available 90 days before contract expiration
+- Grace period of 30 days after contract expiration for renewal without service interruption
+
+12. PAYMENT FAILURES AND SUSPENSION
+---------------------------------------
+If a subscription payment fails:
+
+DAY 1: Payment failure notification sent via email
+DAY 3: Second payment attempt made automatically; reminder email sent
+DAY 7: Third payment attempt; in-app notification; limited feature access warning
+DAY 10: Subscription suspended; most features disabled; data preserved
+DAY 30: Final notice; update payment method to reactivate
+DAY 60: Subscription cancelled; data archival begins
+DAY 90: Archived data eligible for permanent deletion
+
+TO REACTIVATE:
+- During suspension (days 10-30): Update payment method; subscription reactivated automatically
+- After cancellation (days 30-60): Resubscribe; data restored from archive
+- After 60 days: Resubscribe; data may have been deleted
+
+IMPORTANT: To avoid service interruption, keep your payment method up to date. Add a backup payment method at Account Settings > Payment Methods > Add Backup.
+
+13. TAXES AND FEES
+--------------------
+Subscription prices are listed exclusive of applicable taxes. The following taxes may apply:
+
+- US state sales tax (varies by state, 0-10.25%)
+- EU VAT (varies by country, 17-27%)
+- UK VAT (20%)
+- Canadian GST/HST/PST (varies by province)
+- Australian GST (10%)
+- Other applicable local taxes
+
+TAX-EXEMPT ORGANIZATIONS:
+- Upload tax-exempt certificate at Account Settings > Payment > Tax Exemption
+- Exemption applies to future billing; retroactive adjustment available for the current billing period
+- Annual certificate renewal required
+
+14. PROMOTIONAL PRICING
+--------------------------
+TechCorp periodically offers promotional pricing on subscriptions:
+
+COMMON PROMOTIONS:
+- New subscriber discounts (up to 50% off first 3 months)
+- Annual plan discounts (typically save 15-20% vs. monthly)
+- Bundle discounts (save 20-35% with TechCorp One bundles)
+- Student discounts (up to 40% off select subscriptions; requires verification)
+- Black Friday / Cyber Monday deals (up to 60% off annual plans)
+- Loyalty discounts for existing subscribers (offered at renewal)
+
+PROMOTIONAL TERMS:
+- Promotional rates apply for the specified duration only
+- After the promotional period, standard pricing applies
+- Promotional pricing cannot be combined with other offers unless stated
+- TechCorp reserves the right to modify or end promotions at any time
+- Existing subscribers may request price matching for public promotions within 14 days
+
+15. CONTACT INFORMATION
+-------------------------
+Billing Support Phone: 1-800-TECH-BILL (1-800-832-4245)
+Email: billing@techcorp-global.com
+Enterprise Billing: enterprise-billing@techcorp-global.com
+Billing Portal: www.techcorp-global.com/billing
+Subscription Management: Account Settings > Subscriptions

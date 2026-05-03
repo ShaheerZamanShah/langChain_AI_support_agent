@@ -1,0 +1,358 @@
+TECHCORP GLOBAL — ACCOUNT MANAGEMENT GUIDE
+=============================================
+Document Version: 2.9 | Effective Date: January 1, 2026 | Department: Customer Experience
+
+TABLE OF CONTENTS
+-----------------
+1. Overview
+2. Creating a TechCorp Account
+3. Account Settings and Profile
+4. Two-Factor Authentication
+5. Account Security Best Practices
+6. Managing Payment Methods
+7. Order History and Invoices
+8. Registered Devices
+9. TechCorp Cloud Storage
+10. TechCorp Premium Membership
+11. Family Sharing
+12. Enterprise Account Management
+13. Account Recovery
+14. Account Deletion
+15. Privacy and Data Management
+16. Contact Information
+
+1. OVERVIEW
+-----------
+Your TechCorp Global account is your central hub for managing purchases, devices, subscriptions, and support. A single TechCorp ID gives you access to all TechCorp services including the online store, cloud storage, device management, premium membership, and customer support.
+
+This guide covers everything you need to know about creating, managing, securing, and using your TechCorp account.
+
+2. CREATING A TECHCORP ACCOUNT
+---------------------------------
+To create a TechCorp Global account:
+
+Step 1: Visit www.techcorp-global.com/create-account or open Settings > Sign In on any TechCorp device
+Step 2: Enter your email address (this becomes your TechCorp ID)
+Step 3: Create a strong password (minimum 12 characters, must include uppercase, lowercase, number, and special character)
+Step 4: Enter your full name, date of birth, and country
+Step 5: Verify your email address by clicking the link sent to your inbox
+Step 6: Optionally add a phone number for two-factor authentication
+Step 7: Review and accept the Terms of Service and Privacy Policy
+Step 8: Your account is now active
+
+REQUIREMENTS:
+- Must be 13 years or older (16 in EU countries, or with parental consent)
+- One account per email address
+- Corporate email addresses can be linked to enterprise accounts
+- Account is free; no credit card required for basic account
+
+3. ACCOUNT SETTINGS AND PROFILE
+----------------------------------
+Access your account settings at www.techcorp-global.com/account or Settings > [Your Name] on any TechCorp device.
+
+EDITABLE PROFILE INFORMATION:
+- Display name (shown in reviews and community forums)
+- Profile photo
+- Email address (requires re-verification)
+- Phone number
+- Shipping addresses (up to 10 saved addresses)
+- Date of birth
+- Communication preferences (email, SMS, push notifications)
+- Language preference
+- Time zone
+
+NOTIFICATION SETTINGS:
+- Order updates: Email and/or push notifications
+- Shipping notifications: Email and/or SMS
+- Promotional offers: Email (opt-in required)
+- Security alerts: Always enabled (cannot be disabled)
+- Product announcements: Email and/or push
+- Support ticket updates: Email and/or push
+
+4. TWO-FACTOR AUTHENTICATION (2FA)
+--------------------------------------
+TechCorp Global strongly recommends enabling two-factor authentication for enhanced account security.
+
+SUPPORTED 2FA METHODS:
+a) SMS Verification: One-time code sent to your phone number
+b) Authentication App: Compatible with Google Authenticator, Authy, Microsoft Authenticator
+c) Hardware Security Key: FIDO2/WebAuthn compatible keys (YubiKey, TechCorp SecureKey)
+d) TechCorp Device Verification: Push notification to a trusted TechCorp device
+
+SETTING UP 2FA:
+Step 1: Go to Account Settings > Security > Two-Factor Authentication
+Step 2: Choose your preferred method
+Step 3: Follow the on-screen setup instructions
+Step 4: Save backup recovery codes (10 single-use codes provided)
+Step 5: Verify setup by completing a test authentication
+
+BACKUP CODES: Store your 10 backup recovery codes in a secure location. Each code can only be used once. If you exhaust all backup codes, generate new ones from your account settings. If you lose access to your 2FA method and backup codes, you will need to go through the identity verification process to regain account access.
+
+5. ACCOUNT SECURITY BEST PRACTICES
+--------------------------------------
+- Use a unique, strong password not used on any other service
+- Enable two-factor authentication (hardware key recommended for highest security)
+- Review active sessions regularly: Account Settings > Security > Active Sessions
+- Sign out of unused devices: Account Settings > Security > Devices > Sign Out
+- Never share your password or recovery codes
+- Be cautious of phishing emails (TechCorp will never ask for your password via email)
+- Update your password every 6 months
+- Review app permissions: Account Settings > Security > Connected Apps
+- Enable login notifications to receive alerts for new sign-ins
+- Use Passkeys for passwordless authentication (available on compatible devices)
+
+SUSPICIOUS ACTIVITY:
+If you notice unauthorized activity on your account:
+1. Change your password immediately
+2. Review and revoke active sessions
+3. Check for unauthorized purchases or changes
+4. Contact Security Support: security@techcorp-global.com
+5. Enable enhanced protection: Account Settings > Security > Enhanced Protection
+
+6. MANAGING PAYMENT METHODS
+------------------------------
+Add, edit, or remove payment methods at Account Settings > Payment Methods.
+
+SUPPORTED PAYMENT METHODS:
+- Credit cards: Visa, Mastercard, American Express, Discover
+- Debit cards
+- PayPal
+- TechCorp Store Credit
+- Gift Cards
+- Bank account (ACH) for US customers
+- Apple Pay / Google Pay (on compatible devices)
+- Cryptocurrency (Bitcoin, Ethereum) via BitPay integration
+- Enterprise invoice billing (enterprise accounts only)
+
+PAYMENT SECURITY:
+- All payment information is encrypted using AES-256 encryption
+- Card numbers are tokenized and never stored in plain text
+- PCI DSS Level 1 compliant
+- 3D Secure 2.0 authentication for online transactions
+- Transaction limit alerts can be configured per payment method
+
+7. ORDER HISTORY AND INVOICES
+---------------------------------
+Access your complete purchase history at Account Settings > Order History.
+
+AVAILABLE INFORMATION:
+- Order number, date, and status
+- Product details and pricing
+- Payment method used
+- Shipping tracking information
+- Downloadable PDF invoices
+- Return and refund status
+
+ORDER STATUSES:
+- Pending: Order received, awaiting payment confirmation
+- Confirmed: Payment processed, preparing for shipment
+- Shipped: Package dispatched with tracking number
+- Out for Delivery: Package is with the local carrier for final delivery
+- Delivered: Package has been delivered
+- Cancelled: Order was cancelled before shipment
+- Refunded: Refund has been processed
+
+INVOICE MANAGEMENT:
+- PDF invoices available for all completed orders
+- Enterprise accounts can access consolidated monthly invoices
+- Tax-exempt certificates can be uploaded for applicable orders
+- Invoice corrections available within 60 days of order
+
+8. REGISTERED DEVICES
+------------------------
+View and manage all devices linked to your TechCorp account at Account Settings > Devices.
+
+FOR EACH DEVICE YOU CAN:
+- View device name, model, serial number, and last active date
+- Enable or disable Find My Device
+- Remotely lock the device
+- Remotely erase the device
+- Remove the device from your account
+- View warranty status and coverage details
+- Schedule service appointments
+
+DEVICE LIMITS:
+- Maximum 10 devices per consumer account
+- Up to 100 devices per enterprise account
+- Devices removed from an account require re-authentication to re-add
+
+9. TECHCORP CLOUD STORAGE
+----------------------------
+TechCorp Cloud provides seamless backup and sync for all your devices.
+
+STORAGE PLANS:
+- Free: 5GB (included with every TechCorp account)
+- Basic: 50GB — $0.99/month
+- Standard: 200GB — $2.99/month
+- Premium: 2TB — $9.99/month
+- Family: 2TB shared — $14.99/month (up to 6 family members)
+- Enterprise: Custom storage — Contact enterprise sales
+
+WHAT IS BACKED UP:
+- Photos and videos (full resolution or optimized)
+- Device settings and preferences
+- App data and documents
+- Messages and call history
+- Contacts and calendars
+- Passwords and keychain (encrypted)
+- Health data
+
+MANAGING CLOUD STORAGE:
+- View storage breakdown: Account Settings > Cloud > Storage Management
+- Optimize storage: Enable "Optimize Device Storage" to keep full-res photos only in cloud
+- Auto-delete old backups: Configurable retention periods
+- Selective sync: Choose which folders and categories to sync
+
+10. TECHCORP PREMIUM MEMBERSHIP
+-----------------------------------
+TechCorp Premium is our loyalty program offering exclusive benefits.
+
+MEMBERSHIP TIERS:
+a) PREMIUM ($9.99/month or $99/year):
+   - Free expedited shipping on all orders
+   - Extended return window (60 days instead of 30)
+   - 200GB cloud storage included
+   - Priority customer support
+   - Early access to new product launches
+   - 10% discount on accessories
+
+b) PREMIUM PLUS ($19.99/month or $199/year):
+   - All Premium benefits
+   - Free overnight shipping
+   - 2TB cloud storage included
+   - 24/7 dedicated support line
+   - 15% discount on accessories
+   - Annual device health check
+   - Complimentary TechCare Basic on new purchases
+   - Access to exclusive Premium Plus events
+
+ENROLLMENT:
+- Sign up at www.techcorp-global.com/premium or Account Settings > Membership
+- Cancel anytime; benefits continue until end of billing period
+- Refund available within first 14 days if no benefits have been used
+
+11. FAMILY SHARING
+--------------------
+Share purchases and subscriptions with up to 6 family members.
+
+SHARED FEATURES:
+- Shared cloud storage (Family plan)
+- Shared app and media purchases
+- Shared Premium membership benefits
+- Family location sharing
+- Parental controls for child accounts
+- Shared payment method (optional)
+
+SETUP:
+Step 1: Account Settings > Family Sharing > Set Up Family
+Step 2: Invite family members via email
+Step 3: Each member accepts the invitation from their account
+Step 4: Configure sharing preferences and parental controls
+
+PARENTAL CONTROLS:
+- Screen time limits per app category
+- Content restrictions by age rating
+- Purchase approval required for minors
+- Location sharing always on for child accounts
+- Communication safety features
+
+12. ENTERPRISE ACCOUNT MANAGEMENT
+-------------------------------------
+Enterprise accounts provide centralized management for organizations.
+
+FEATURES:
+- Centralized device management with MDM (Mobile Device Management) integration
+- Bulk device enrollment and configuration
+- Custom app deployment and management
+- User provisioning via SSO (SAML 2.0, OIDC) and SCIM
+- Role-based access control (Admin, Manager, User)
+- Audit logs for all account activities
+- Custom security policies
+- Dedicated account manager
+- Volume licensing for software and services
+
+ENTERPRISE SETUP:
+Contact enterprise-sales@techcorp-global.com or visit www.techcorp-global.com/enterprise.
+
+13. ACCOUNT RECOVERY
+-----------------------
+If you lose access to your account:
+
+FORGOT PASSWORD:
+Step 1: Go to www.techcorp-global.com/reset-password
+Step 2: Enter your TechCorp ID (email address)
+Step 3: Choose recovery method: Email, SMS, or security questions
+Step 4: Follow the instructions to create a new password
+
+LOCKED ACCOUNT:
+- Accounts are temporarily locked after 5 consecutive failed login attempts
+- Wait 30 minutes for automatic unlock, or click "Unlock Account" in the lockout email
+- If you didn't trigger the lockout, change your password immediately after unlocking
+
+LOST 2FA ACCESS:
+Step 1: Use a backup recovery code (if available)
+Step 2: If no backup codes: Visit www.techcorp-global.com/account-recovery
+Step 3: Verify your identity with:
+   - Government-issued photo ID
+   - Last 4 digits of payment method on file
+   - Answer to security questions
+Step 4: Identity verification takes 24-48 hours
+Step 5: 2FA will be temporarily disabled, allowing you to sign in and reconfigure
+
+14. ACCOUNT DELETION
+-----------------------
+To permanently delete your TechCorp account:
+
+Step 1: Back up any data you wish to keep (cloud data will be deleted)
+Step 2: Cancel all active subscriptions
+Step 3: Go to Account Settings > Privacy > Delete Account
+Step 4: Enter your password and confirm
+Step 5: A 30-day grace period begins during which you can reactivate
+Step 6: After 30 days, all data is permanently and irreversibly deleted
+
+WHAT IS DELETED:
+- All personal information
+- Order history
+- Cloud storage data
+- Device registrations
+- Payment methods
+- Support ticket history
+- Reviews and forum posts
+
+WHAT IS RETAINED (for legal compliance):
+- Transaction records (up to 7 years per tax regulations)
+- Warranty claims data (for the duration of active warranties)
+
+15. PRIVACY AND DATA MANAGEMENT
+-----------------------------------
+TechCorp is committed to protecting your privacy. Manage your data at Account Settings > Privacy.
+
+DATA ACCESS:
+- Download your data: Request a complete copy of all data TechCorp has about you (delivered within 7 days)
+- Data portability: Export data in standard formats (JSON, CSV)
+
+DATA CONTROL:
+- Ad personalization: Opt out of personalized advertising
+- Analytics sharing: Control whether anonymized usage data is shared
+- Location history: View and delete location data
+- Search history: View and delete product search history
+- Browsing data: Manage cookies and tracking preferences
+
+GDPR/CCPA RIGHTS:
+- Right to access: Know what data we collect
+- Right to rectification: Correct inaccurate data
+- Right to erasure: Delete your data (see Account Deletion)
+- Right to portability: Export your data
+- Right to object: Object to specific data processing activities
+- Right to restrict: Limit how your data is processed
+
+Submit privacy requests at privacy@techcorp-global.com or Account Settings > Privacy > Submit Request.
+
+16. CONTACT INFORMATION
+-------------------------
+Account Support Phone: 1-800-TECH-ACCT (1-800-832-4228)
+Email: accounts@techcorp-global.com
+Security Team: security@techcorp-global.com
+Privacy Team: privacy@techcorp-global.com
+Enterprise Sales: enterprise-sales@techcorp-global.com
+Live Chat: Available on www.techcorp-global.com (24/7)
